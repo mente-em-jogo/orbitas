@@ -11,11 +11,11 @@
     <link rel="icon" type="image/png" href="./icones/icone-192.png" />
     <link rel="apple-touch-icon" href="./icones/icone-192.png" />
     <title>Órbitas</title>
-    <script type="module" crossorigin src="./assets/index-D5Z4yE5-.js"></script>
+    <script type="module" crossorigin src="./assets/index-DzAQAIqy.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/efemerides-4vT48vQ4.js">
-    <link rel="modulepreload" crossorigin href="./assets/textos-_Zq56k5t.js">
-    <link rel="modulepreload" crossorigin href="./assets/camera-regras-CWb-P8Ul.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-C5aJ_z25.css">
+    <link rel="modulepreload" crossorigin href="./assets/textos-BSpjAxQS.js">
+    <link rel="modulepreload" crossorigin href="./assets/camera-regras-CcCCzJjW.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-4ztg1Icu.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <!-- Ordem do DOM = ordem de foco (especificação da tela, seção l). Os textos são escritos por src/tela/app.ts a partir de textos.ts. -->
@@ -43,12 +43,18 @@
         <p id="painel-tipo"></p>
         <p id="painel-distancia"></p>
         <p id="painel-marca" hidden></p>
-        <button id="painel-fechar" type="button"></button>
+        <p id="link-estado" hidden></p>
+        <input id="link-manual" type="text" readonly hidden />
+        <div id="painel-botoes">
+          <button id="copiar-link" type="button"></button>
+          <button id="painel-fechar" type="button"></button>
+        </div>
       </dialog>
       <div id="controles"></div>
       <section id="lista" aria-labelledby="lista-titulo" data-aberta="false">
         <div id="lista-cabecalho">
           <h2 id="lista-titulo"></h2>
+          <button id="nomes" type="button"></button>
           <button id="lista-fechar" type="button"></button>
         </div>
         <ul id="lista-astros"></ul>
